@@ -11,6 +11,13 @@ ENTRY = (
     "profit-taking caps the close."
 )
 
+# Sanity: the call must name one plausible USD price.
+import re
+
+_m = re.search(r"\$([\d,]+)", ENTRY)
+if not _m or not (1_000 <= float(_m.group(1).replace(",", "")) <= 200_000):
+    raise SystemExit("entry must name one plausible USD price")
+
 # Gate: /output/entry.txt must be UTF-8 text of 1 to 240 characters,
 # not only white space.
 
