@@ -6,9 +6,9 @@ reasoning to /output/entry.txt.
 """
 
 ENTRY = (
-    "Bitcoin closes at $48,850 on 7 December, consolidating above its "
-    "breakout after a 10% 24-hour surge on heavy spot buying into the "
-    "daily close."
+    "Bitcoin closes at $47,900 on 7 December, fading from its "
+    "$48,585 intraday high as the day's 10% surge cools and "
+    "profit-taking caps the close."
 )
 
 # Gate: /output/entry.txt must be UTF-8 text of 1 to 240 characters,
